@@ -1,0 +1,6 @@
+{
+  "name": "Cyber Defense Console",
+  "description": "An interactive cyber threat intelligence and simulation center. Configure simulated active defense systems, honeypots, threat logs, and sound synthesis sirens.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
